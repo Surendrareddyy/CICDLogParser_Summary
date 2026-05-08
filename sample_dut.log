@@ -1,0 +1,8 @@
+[2023-10-27 10:00:05] [INFO] System Booted Successfully.
+[2023-10-27 10:05:12] [DEBUG] Received command: CMD_START_UPDATE
+[2023-10-27 10:05:13] [INFO] Entering Update Mode...
+[2023-10-27 10:05:15] [DEBUG] Writing block 40... OK
+[2023-10-27 10:05:16] [DEBUG] Writing block 41... OK
+[2023-10-27 10:05:17] [DEBUG] Writing block 42... 
+[2023-10-27 10:05:47] [CRITICAL] HARDWARE_WATCHDOG_TRIGGERED: I/O Hang detected on Bus 0x01.
+[2023-10-27 10:05:47] [ERROR] Internal Memory Error: 0xDEADBEEF

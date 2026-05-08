@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-7.4.0, pluggy-1.2.0
+rootdir: /home/jenkins/workspace/project
+collected 3 items
+
+tests/test_connectivity.py .                                             [ 33%]
+tests/test_firmware_update.py F                                          [ 66%]
+tests/test_power_cycle.py .                                              [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_firmware_update ___________________________
+tests/test_firmware_update.py:42: in test_firmware_update
+    result = dut.apply_update("v2.0.1")
+E   RuntimeError: Update failed: Communication timeout after 30 seconds.
+----------------------------- Captured stderr call -----------------------------
+ERROR:root:Timeout reached at state: FLASHING_BLOCK_42
+=========================== short test summary info ============================
+FAILED tests/test_firmware_update.py::test_firmware_update - RuntimeError...
+========================= 1 failed, 2 passed in 45.2s ==========================

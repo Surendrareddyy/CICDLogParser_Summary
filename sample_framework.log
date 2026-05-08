@@ -1,0 +1,7 @@
+2023-10-27 10:05:12,123 - Framework - INFO - Initializing SSH connection to 192.168.1.50
+2023-10-27 10:05:12,450 - Framework - DEBUG - Connection established.
+2023-10-27 10:05:12,451 - Framework - INFO - Uploading firmware image...
+2023-10-27 10:05:13,900 - Framework - INFO - Executing remote command: 'sys_update --file /tmp/v2.0.1.bin'
+2023-10-27 10:05:17,001 - Framework - WARNING - Heartbeat missed for 5 seconds.
+2023-10-27 10:05:22,001 - Framework - WARNING - Heartbeat missed for 10 seconds.
+2023-10-27 10:05:42,001 - Framework - ERROR - Polling loop terminated: TIMEOUT_EXCEPTION.
